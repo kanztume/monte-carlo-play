@@ -1,3 +1,3 @@
-# monte-carlo-area-approx
+# monte-carlo-play
 このリポジトリの概要
 このリポジトリは、さまざまな面積や円周率などをモンテカルロ法で近似した結果とコードです．
